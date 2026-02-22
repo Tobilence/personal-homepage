@@ -1,0 +1,138 @@
+.page {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 0 5% 4rem;
+}
+
+.buttonRow {
+	display: flex;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+}
+
+.buttonPrimary {
+	display: inline-block;
+	background: var(--accent);
+	color: var(--surface-base);
+	font-weight: 600;
+	padding: 0.7rem 1rem;
+	border-radius: 10px;
+	border: 1px solid var(--accent);
+}
+
+.buttonPrimary:hover {
+	background: transparent;
+	color: var(--text-primary);
+}
+
+.buttonSecondary {
+	display: inline-block;
+	border: 1px solid var(--border-strong);
+	color: var(--text-primary);
+	padding: 0.7rem 1rem;
+	border-radius: 10px;
+}
+
+.buttonSecondary:hover {
+	border-color: var(--accent);
+	color: var(--accent);
+}
+
+.gridTwo {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.gridThree {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.gridFour {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.list {
+	margin: 0;
+	padding-left: 1rem;
+	display: grid;
+	gap: 0.6rem;
+}
+
+.list li {
+	color: var(--text-secondary);
+	line-height: 1.5;
+}
+
+.inlineMeta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	margin-top: 0.6rem;
+}
+
+.chip {
+	display: inline-flex;
+	padding: 0.25rem 0.55rem;
+	border-radius: 999px;
+	font-size: 0.82rem;
+	background: var(--surface-soft);
+	border: 1px solid var(--border);
+	color: var(--text-secondary);
+}
+
+.stack {
+	display: grid;
+	gap: 1rem;
+}
+
+.smallText {
+	color: var(--text-secondary);
+	font-size: 0.95rem;
+	margin: 0;
+}
+
+.contactAction {
+	display: block;
+	padding: 1rem;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	background: var(--surface-elevated);
+	transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.contactAction:hover {
+	border-color: var(--border-strong);
+	transform: translateY(-1px);
+}
+
+.contactAction p {
+	margin: 0.35rem 0 0;
+	color: var(--text-secondary);
+}
+
+@media only screen and (max-width: 980px) {
+	.gridFour {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.gridThree {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media only screen and (max-width: 680px) {
+	.page {
+		padding: 0 6% 3rem;
+	}
+
+	.gridFour,
+	.gridThree,
+	.gridTwo {
+		grid-template-columns: 1fr;
+	}
+}

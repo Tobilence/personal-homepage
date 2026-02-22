@@ -1,0 +1,108 @@
+.list {
+	display: grid;
+	gap: 1.3rem;
+}
+
+.caseRow {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(290px, 0.9fr);
+	gap: 1rem;
+	align-items: stretch;
+	padding: 1rem;
+	border-radius: 18px;
+	background: #5e4b56;
+}
+
+.reverse {
+	grid-template-columns: minmax(290px, 0.9fr) minmax(0, 1.2fr);
+}
+
+.reverse .copyBlock {
+	order: 2;
+}
+
+.reverse .imageBlock {
+	order: 1;
+}
+
+.copyBlock {
+	padding: 0.65rem 0.7rem;
+	display: grid;
+	gap: 0.8rem;
+	align-content: center;
+}
+
+.copyBlock h3 {
+	margin: 0;
+	color: #f9f3ec;
+	font-size: clamp(1.2rem, 2.4vw, 1.7rem);
+	line-height: 1.25;
+}
+
+.blurb {
+	margin: 0;
+	color: #f2e4d5;
+	line-height: 1.5;
+}
+
+.copyBlock ul {
+	margin: 0;
+	padding-left: 1rem;
+	color: #fffaf5;
+	display: grid;
+	gap: 0.35rem;
+}
+
+.metaRow {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.7rem;
+	align-items: center;
+}
+
+.metaRow span {
+	display: inline-block;
+	padding: 0.35rem 0.6rem;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.15);
+	color: #fffaf5;
+	font-size: 0.85rem;
+}
+
+.metaRow a {
+	display: inline-block;
+	padding: 0.35rem 0.6rem;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.7);
+	color: #fffaf5;
+	font-size: 0.85rem;
+}
+
+.metaRow a:hover {
+	background: rgba(255, 255, 255, 0.14);
+}
+
+.imageBlock {
+	min-height: 260px;
+	border-radius: 14px;
+	background-color: #ceb89f;
+	background-size: cover;
+	background-position: center;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+@media only screen and (max-width: 900px) {
+	.caseRow,
+	.reverse {
+		grid-template-columns: 1fr;
+	}
+
+	.reverse .copyBlock,
+	.reverse .imageBlock {
+		order: unset;
+	}
+
+	.imageBlock {
+		min-height: 220px;
+	}
+}
